@@ -1,0 +1,56 @@
+{
+  "schema": 1,
+  "source": "tova-explore",
+  "generatedAt": "2026-12-03T22:20:24.627Z",
+  "slug": "autoelectric",
+  "name": "Auto electrician Christchurch Blenheim| Auto Electric City",
+  "city": "Christchurch",
+  "industry": {
+    "label": "Mechanics & car repair",
+    "niche": "mechanics & car repair",
+    "group": "Retail & automotive"
+  },
+  "contact": {
+    "phone": "+6433499024",
+    "address": "80 Carmen Rd, Christchurch",
+    "hours": [
+      "Mon – Fri: 9:00 AM to 6:00 PM"
+    ]
+  },
+  "social": {
+    "facebook": "https://www.facebook.com/881299815335650"
+  },
+  "about": {
+    "overview": "Welcome to Auto Electric City, Auto Electrician Christchurch Blenheim Auto Electric City, an automotive electrical business based in Christchurch and Blenheim, specialises in the supply and servicing of all auto electrical & electronic parts and components for motor vehicles, air conditioning repairs, and batteries. At our Christchurch and Blenheim branches, we use qualified auto electric […]",
+    "tagline": "Auto Electric City * Auto electrician Christchurch Blenheim| Auto Electric City"
+  },
+  "before": {
+    "url": "http://www.autoelectric.co.nz/",
+    "domain": "autoelectric.co.nz",
+    "finalUrl": "https://autoelectric.co.nz/",
+    "title": "Auto Electric City * Auto electrician Christchurch Blenheim| Auto Electric City",
+    "pages": 8,
+    "score": 26,
+    "assessedAt": "2026-12-03T09:17:33.771Z",
+    "issues": [
+      {
+        "id": "no-contact-path",
+        "title": "No easy way to get in touch",
+        "evidence": "No tap-to-call link and no enquiry form on the homepage."
+      },
+      {
+        "id": "no-meta-desc",
+        "title": "No search description",
+        "evidence": "No meta description, so Google chooses random page text for search results."
+      }
+    ],
+    "screenshot": "screenshots/before-desktop.jpg"
+  },
+  "ours": {
+    "pagesUrl": "https://tova-studio.github.io/auto-electrician-christchurch-blenheim-auto-elec/",
+    "repoUrl": "https://github.com/tova-studio/auto-electrician-christchurch-blenheim-auto-elec",
+    "generator": "claude",
+    "screenshot": "screenshots/after-desktop.jpg",
+    "publishedAt": "2026-12-03T22:20:24.627Z"
+  }
+}
